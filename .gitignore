@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Сейсмические данные и тяжелые файлы
+*.segy
+*.sgy
+*.npy
+data/
